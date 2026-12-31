@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robust-dga"
+version = "0.1.0"
+description = "Reproducible experiments on disease–gene prediction under localized evidence loss"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==1.26.4", "scipy==1.15.2", "pandas==2.2.3",
+    "scikit-learn==1.6.1", "networkx==3.4.2", "requests", "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

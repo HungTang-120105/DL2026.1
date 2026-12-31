@@ -1,0 +1,22 @@
+{
+  "external/GDAs-OT/data/DO_data.zip": {
+    "url": "https://raw.githubusercontent.com/RuhaoLiu/GDAs-OT/a9951bd2b2dfb61867d2a36390f8d167a5683ce8/data/DO_data.zip",
+    "sha256": "8ebecb3c4dfbfb9ff9e39f59aec13d76399fb9fb5e0cdda2a2fee4e49ca8e513",
+    "bytes": 1441146
+  },
+  "external/GDAs-OT/data/GO_data.zip": {
+    "url": "https://raw.githubusercontent.com/RuhaoLiu/GDAs-OT/a9951bd2b2dfb61867d2a36390f8d167a5683ce8/data/GO_data.zip",
+    "sha256": "33dec8d4a485f00e7565a6d253dd3058ef08ee7914472b3ab2aaaa6bebdb3046",
+    "bytes": 5709289
+  },
+  "external/GDAs-OT/data/HumanNet_data.zip": {
+    "url": "https://raw.githubusercontent.com/RuhaoLiu/GDAs-OT/a9951bd2b2dfb61867d2a36390f8d167a5683ce8/data/HumanNet_data.zip",
+    "sha256": "bf0aaceb9bc6d2570fe866ad900852256613aa4b184aa2097261fa9a01cce8a7",
+    "bytes": 11219878
+  },
+  "external/GDAs-OT/data/Dis2Gene.zip": {
+    "url": "https://raw.githubusercontent.com/RuhaoLiu/GDAs-OT/a9951bd2b2dfb61867d2a36390f8d167a5683ce8/data/Dis2Gene.zip",
+    "sha256": "73a6516940a7e1603863edd027d81183c482301b72c0c9a1beab262ca8ae39f2",
+    "bytes": 7677069
+  }
+}
